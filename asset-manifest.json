@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sepolia-wallet/static/css/main.89911149.css",
+    "main.js": "/sepolia-wallet/static/js/main.a3477775.js",
+    "static/js/453.cf76a524.chunk.js": "/sepolia-wallet/static/js/453.cf76a524.chunk.js",
+    "index.html": "/sepolia-wallet/index.html",
+    "main.89911149.css.map": "/sepolia-wallet/static/css/main.89911149.css.map",
+    "main.a3477775.js.map": "/sepolia-wallet/static/js/main.a3477775.js.map",
+    "453.cf76a524.chunk.js.map": "/sepolia-wallet/static/js/453.cf76a524.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.89911149.css",
+    "static/js/main.a3477775.js"
+  ]
+}
